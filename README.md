@@ -108,8 +108,6 @@ Toàn bộ notebook trong `notebooks/colab/` đều chạy trực tiếp bằng 
 ```
 
 
-**Lưu ý về file chưa có trong ZIP:** `Manifest.toml`, `docs/Report.tex`, `docs/figures/`, `docs/benchmark_data/` và `spmf/spmf.jar` không được đóng gói. `data/benchmark/` chỉ có `.gitkeep`, còn `data/chapter3/groceries.csv` được tải khi chạy ứng dụng. Script `scripts/compare_spmf_cli.jl` **đã có sẵn**, không cần chép thêm. Nếu cần biên dịch lại PDF từ LaTeX, phải bổ sung nguồn LaTeX và các hình tương ứng.
-
 ---
 
 ## 4. Hướng dẫn cài đặt & chạy
